@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="todo-app">
+
+        <!-- HEADER -->
+        <div class="header">
+            <h2>To Do List<img src="image/icon.png"></h2>
+
+            <div class="date">
+                 <img src="image/Calendar pink icon logo.png" alt="Calendar">
+                 <p id="current-date"></p>
+            </div>
+        </div>
+
+        <!-- INPUT -->
+        <div class="row">
+            <input type="text" id="input-box"
+                placeholder="Tambahkan text anda">
+           <button onclick="TambahkanTugas()">
+               <img src="image/icon add.png" alt="Tambah">
+               Tambahkan
+           </button>
+        </div>
+
+        <!-- FILTER -->
+        <div class="filter-section">
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">
+                   <img src="image/all.png" alt=""> Semua
+                </button>
+                <button class="filter-btn" data-filter="active">
+                    ◷ &nbsp; Aktif
+                </button>
+                <button class="filter-btn" data-filter="completed">
+                    <img src="image/done.png" alt=""> Selesai
+                </button>
+            </div>
+
+            <span class="task-count" id="task-count">0 tugas</span>
+        </div>
+
+        <!-- TASK LIST -->
+        <ul id="list-container"></ul>
+
+        <!-- PROGRESS -->
+        <div class="progress-section">
+            <div class="progress-info">
+                <img src="image/progress.png" alt="Progress" class="progress-icon">
+                <div>
+                    <h3>Progress</h3>
+                    <p id="progress-text">0 dari 0 tugas selesai</p>
+                </div>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress-fill"></div>
+            </div>
+
+            <span id="progress-percent">0%</span>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
